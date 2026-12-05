@@ -107,6 +107,10 @@ Fixes #1234
 Co-authored-by: Name Here <email@here>
 ```
 
+Only humans can be authors or co-authors. If an AI tool helped, use an `Assisted-by` trailer instead, as the [AI Policy](https://github.com/nvm-sh/.github/blob/HEAD/AI_POLICY.md) requires.
+
+# AI Policy
+All contributions must follow the [AI Policy](https://github.com/nvm-sh/.github/blob/HEAD/AI_POLICY.md), which requires disclosing any use of AI tools.
 
 # Code of Conduct
 [Code of Conduct](https://github.com/nvm-sh/.github/blob/HEAD/CODE_OF_CONDUCT.md)
